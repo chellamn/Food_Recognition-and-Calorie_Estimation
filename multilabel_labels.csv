@@ -1,0 +1,932 @@
+image_path,labels
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (1).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (1).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (10).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (10).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (11).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (11).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (12).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (12).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (13).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (13).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (14).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (14).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (15).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (15).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (16).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (16).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (17).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (17).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (18).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (18).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (19).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (19).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (2).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (2).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (20).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (20).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (21).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (21).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (22).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (22).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (23).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (23).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (24).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (24).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (25).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (25).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (26).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (26).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (27).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (27).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (28).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (28).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (29).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (3).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (3).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (30).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (31).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (32).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (33).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (34).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (35).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (36).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (37).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (38).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (39).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (4).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (4).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (40).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (41).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (42).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (43).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (44).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (45).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (46).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (47).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (48).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (49).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (5).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (5).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (50).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (51).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (52).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (53).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (54).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (55).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (56).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (57).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (58).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (59).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (6).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (6).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (60).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (61).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (62).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (63).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (64).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (65).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (66).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (67).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (68).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (69).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (7).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (7).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (70).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (71).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (72).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (73).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (74).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (75).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (76).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (8) - Copy.jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (8).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (8).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (9).jpeg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/idli/Idli (9).jpg,idli
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (1).jpeg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (1).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (1).png,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (10) - Copy.jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (10).jpeg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (10).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (11).jpeg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (11).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (12).jpeg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (12).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (13).jpeg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (13).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (14).jpeg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (14).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (15).jpeg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (15).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (16).jpeg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (16).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (17).jpeg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (17).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (18).jpeg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (18).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (19).jpeg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (19).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (2).jpeg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (2).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (2).png,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (20).jpeg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (20).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (21).jpeg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (21).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (22).jpeg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (22).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (23).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (24).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (25).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (26).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (27).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (28).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (29).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (3).jpeg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (3).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (3).png,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (30).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (31).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (32).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (33).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (34).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (35).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (36).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (37).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (38).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (39).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (4).jpeg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (4).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (4).png,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (40).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (41).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (42).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (43).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (44).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (45).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (46).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (47).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (48).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (49).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (5).jpeg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (5).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (5).png,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (50).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (51).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (52).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (53).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (54).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (55).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (56).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (57).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (58).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (59).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (6).jpeg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (6).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (6).png,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (60).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (61).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (62).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (63).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (64).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (65).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (66).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (67).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (68).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (69).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (7).jpeg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (7).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (70).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (71).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (72).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (8).jpeg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (8).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (9) - Copy.jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (9).jpeg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/dosa/Dosa (9).jpg,dosa
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/download.webp,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152052-1-_jpg.rf.78447500cd0f37a768bcf83d0c1064ec.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152052-1-_jpg.rf.b711aaf51ec013bb65f340b947f702d2.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152052-1-_jpg.rf.c7530c6f9d5a799efcd449d8dd22a9e0.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152101-1-_jpg.rf.147e7e1b7971fd17ee06d3b3c3031924.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152101-1-_jpg.rf.926f653cf11f158aa349510d6015b236.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152101-1-_jpg.rf.e934aad2816ada81686a39f5d2960cae.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152102-1-_jpg.rf.3412a36b178f949477a4a66085fcdf9f.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152102-1-_jpg.rf.4133d236898c803f4ff683377c7828d4.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152102-1-_jpg.rf.5b66115c9e368f6e3270ca86411a9a74.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152105-1-_jpg.rf.03572773de255ba8be553770d068cf62.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152105-1-_jpg.rf.35fda3d8470e8c4473dfc73c78ed251e.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152105-1-_jpg.rf.4775a84aa94d592a000a4f851d8b16c2.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152127-1-_jpg.rf.47c2c4d7c4a05822b299210026e74827.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152127-1-_jpg.rf.c7cb5145a736494f4edb4207af891d45.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152127-1-_jpg.rf.e7e65c709187703a82be781036b10ab3.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152128-1-_jpg.rf.11b88e2699bf1bcfb6d91c95530c8a7f.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152128-1-_jpg.rf.6c2300e26258359fb6a36a64ccaa5805.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152128-1-_jpg.rf.f544fb6a72f0eb1b5281daa334a35864.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152133-1-_jpg.rf.7d80617bf07dac63d93213ed91f8a3e2.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152133-1-_jpg.rf.a67250cc21f39f618a86e0f07319fb10.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152133-1-_jpg.rf.fb60b51591b2bcdb182365c6bd08d65d.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152134-1-_jpg.rf.42c0f9dedb2972303e043143b1118ee0.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152134-1-_jpg.rf.9995f61a42d8b5b2552b63ff3d10ec85.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152134-1-_jpg.rf.e8646c19b9e0d459d7e6f38990665289.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152140-1-_jpg.rf.1989dd09e856b53b456ac50102f1f97d.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152140-1-_jpg.rf.6cbc237caf394c5ff1018e2e1be84148.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152140-1-_jpg.rf.7543e838ddc18b626c54d8758728c710.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152141-1-_jpg.rf.23a6f3da706183e2528a18394867ccea.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152141-1-_jpg.rf.4b73dbaf1cbd1be03468e3f5c077ff4c.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152141-1-_jpg.rf.cc4707c2c2a6a1cf7656ef5759a907fa.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152142-1-_jpg.rf.34892378dac753e9d695c843c541d369.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152142-1-_jpg.rf.8a73d263cbdc824e632d5323255296c5.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152142-1-_jpg.rf.976b03aeab8dca6d61df6ba29e0c43d0.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152144-1-_jpg.rf.14f2cf4ee19ecd727c7476bd0a751e6d.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152144-1-_jpg.rf.50dc6a1c20c50756c95e6db531c800cc.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152144-1-_jpg.rf.9ddf7d838e461460d96e64261961d349.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152149-1-_jpg.rf.0a5f9845280d880e28a0a8021b1f9ed2.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152149-1-_jpg.rf.9b2995fc400b6cf58119bf9f08d88229.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152149-1-_jpg.rf.a157b08568d2c02c7f4338d171352ae3.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152150-1-_jpg.rf.25796e8a8c007e398469363c0c42c94a.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152150-1-_jpg.rf.510e0d8e67db48bc51f16424e2592f5b.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152150-1-_jpg.rf.656c0d7a2dc8586d3f6730a4447d9346.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152151-1-_jpg.rf.df62d1491120170518cf4afb514b3350.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152151-1-_jpg.rf.f2a19b2ed035323a4d9260759c710264.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152151-1-_jpg.rf.fa4594af199c97a7f87f745a359e783c.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152152-1-_jpg.rf.151e1c4ec84bf0e89fb3e4cf5fa5500a.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152152-1-_jpg.rf.3ba402ffae32df7b18416baecf3763fc.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152152-1-_jpg.rf.5d331a3a273c19e75dbccfd62cf052e5.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152154-1-_jpg.rf.99da17dfa1b6b046983cc56c03fa8114.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152154-1-_jpg.rf.cf2d26d69a758f0e24e0c1abc2ead77e.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152154-1-_jpg.rf.d97d7d6baa3c3b7a8402e57e07d05702.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152156-1-_jpg.rf.2ec928644c582bf99a24307615271b9b.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152156-1-_jpg.rf.e9baa1129dae4f30a8e70ee829e64d29.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152156-1-_jpg.rf.fcce86a9c7a44b82c0383e84075bd9b0.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152235-1-_jpg.rf.740a262039f1ad2d08fec48ff85efbcd.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152235-1-_jpg.rf.b0cccde4903b2b7ce15843ba93a16a26.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152235-1-_jpg.rf.c0d3a8c1f149ad57c09ab03ccbd8fac8.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152236-1-_jpg.rf.1043d36152443ddfb5ff3491091f2c27.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152236-1-_jpg.rf.5c80782e05a0db3983581a22825e581d.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152236-1-_jpg.rf.89804728344b837f81d18a4cc04f711d.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152240-1-_jpg.rf.1d5eb88300202f6360f2129964fca45b.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152240-1-_jpg.rf.b6a792eadc7804bc8640acb9126af05a.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152240-1-_jpg.rf.e03ebcac2634fb0d39b722890162c703.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152241-1-_jpg.rf.3f616f757de61d6a1e3eb4bd662b054b.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152241-1-_jpg.rf.4d705a2bfde807c197e28e96152212a4.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152241-1-_jpg.rf.feedd7ceb64d3d13eaabdf27fe61630b.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152243-1-_jpg.rf.34f75f08d372332da951be3274a3c949.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152243-1-_jpg.rf.9f62bd16df3046000d1891d139b3592e.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152243-1-_jpg.rf.ee2c9768b0ef7e8e06771068571846c9.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152244-1-_jpg.rf.2951798e4de92f6f985f2ebfd9792d87.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152244-1-_jpg.rf.6403fe1cf1834f96550fcdee2a63fbdb.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152244-1-_jpg.rf.c38a00f47d3cfe0f9d1dc1a7bfab9923.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152245-1-_jpg.rf.127e15fa450bbe1dea37b6b4dc03a423.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152245-1-_jpg.rf.8d0698218b69575e4b5847c4bf38d915.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152245-1-_jpg.rf.f8d538f879ea0d510c8131e3727961a7.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152254-1-_jpg.rf.0cbb0516389a0a593ddf89dc97c650f8.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152254-1-_jpg.rf.ac9dd2644449f4c2b428dab1ed799986.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152254-1-_jpg.rf.be0ba9c7ace8b0919a420b52b9b06e52.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152256-1-_jpg.rf.03e998a39cfa4d198c10606cf63004ab.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152256-1-_jpg.rf.0f501ff66ef3206c0a5dfce00ab77228.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152256-1-_jpg.rf.4789d536b35f7f8292b91478003f4677.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152257-1-_jpg.rf.403bafdbbe0322f94828a8ce8635ac94.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152257-1-_jpg.rf.443faefbfb6384e3846d53ae689563e4.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152257-1-_jpg.rf.f8802838b139fbf0fd523367be0f1de3.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152259-1-_jpg.rf.26e0d666ca276366d46a3d054f0a4f17.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152259-1-_jpg.rf.50efa684c4033a9fb1c401757a9bf67b.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152259-1-_jpg.rf.55237ef4b771e5cb397e763378d5a7d9.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152301-1-_jpg.rf.5c93b67a569c7f94e93165e5fc4414d5.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152301-1-_jpg.rf.bf8b284dca9ff9827f3427cc9b3959d3.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152301-1-_jpg.rf.cd95c590588db46ed3d4f0536ad07da1.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152303-1-_jpg.rf.a583b50cf94797fca73ff83c16f8ec59.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152303-1-_jpg.rf.b11e06da881efe72fdc52b45e9728d18.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152303-1-_jpg.rf.b5ec982e74ba0779c0b59c5d217d0929.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152304-1-_jpg.rf.3331bf19e64179e08a485bb1ceeebd41.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152304-1-_jpg.rf.437657e7ca39c47dd5c33807913b61c6.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152304-1-_jpg.rf.c3514a91ead3fb7356c4442ee0e17057.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152309-1-_jpg.rf.70aa98e517057dd8545221148070e4eb.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152309-1-_jpg.rf.d42961a6a7ec86fd44b3c595b5fd97ea.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152309-1-_jpg.rf.f7fe0df10ad5cc6e76b8546f64a8ffc2.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152313-1-_jpg.rf.69493e83a87c89e171581289d8cb69cb.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152313-1-_jpg.rf.b6fec71d9ca4c1f791f1d02b7a717e84.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152313-1-_jpg.rf.c92c3bc9261252ef5bbc9ae4c71458e6.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152314-1-_jpg.rf.72a9e1512bdad2eedeee4fa34e2ec910.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152314-1-_jpg.rf.740fe7a25738a50b4da5c835f1198f9a.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152314-1-_jpg.rf.887151f44cee1c9bac8260e51ded5abf.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152317-1-_jpg.rf.3866f4335f6db6b29fa670f03c01eae5.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152317-1-_jpg.rf.a36bc6df07382ad753df0d2f3e6a5ddd.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152317-1-_jpg.rf.e42c8a5e854a75f460eddd1395cafb90.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152317_1-1-_jpg.rf.50cb44c6f1cfef685464d0bafb368be5.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152317_1-1-_jpg.rf.e7fff237d4def0ab7023befb2cc2dd11.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152317_1-1-_jpg.rf.f1b5a103ff170f3ba533b4158dcbfc63.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152318-1-_jpg.rf.11090b2a7f523f9f3e5e09de25f3d009.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152318-1-_jpg.rf.4822565a41368a167e92fed910a77509.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152318-1-_jpg.rf.f969bbf8e19bbfa921bbf08598362506.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152326-1-_jpg.rf.086e09ecd71161790c1adb83a8fdf60d.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152326-1-_jpg.rf.09397f23f76d544757d772a723931f7b.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152326-1-_jpg.rf.1bbb2950687bb64279667da6af1a96b2.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152329-1-_jpg.rf.6bf86ee44080eabc014765c768a44386.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152329-1-_jpg.rf.9236d2167e8fe4209d68d97400993d9f.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152329-1-_jpg.rf.f4785eb8917b0a10a109a379e12be471.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152332-1-_jpg.rf.93a4995390a6c22ce3adbc171dfab001.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152332-1-_jpg.rf.e24e8fcba461354afcfd2bc53622266c.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152332-1-_jpg.rf.ef842199898b847c4599a7518387af06.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152333-1-_jpg.rf.60e2a4c799e4114d96aa5d98dae33137.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152333-1-_jpg.rf.71f5d9c7a727f0d5cc67c1fed8a3bb7b.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152333-1-_jpg.rf.9ced57ea6784a2785cec093d39fc7c8f.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152334-1-_jpg.rf.068247d130c7396bcca3e293759a08be.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152334-1-_jpg.rf.0f07d48360f08707da7e527098f5bf8b.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152334-1-_jpg.rf.b39d28e4b8fa89126cc2dd7f16f0c440.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152348-1-_jpg.rf.20eb6ba51594fb86dc0a8afc4e5634b7.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152348-1-_jpg.rf.57a8f229e66b5af4ec68ef20e93c0cbb.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152348-1-_jpg.rf.badd7f4d6b6be7dae74330d0982f705f.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152351-1-_jpg.rf.24320af4b27f7857eb82b694a992e706.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152351-1-_jpg.rf.5b491355776f6723f3788518a63f9686.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152351-1-_jpg.rf.b1801d5dc9197f71c91d518f9c64d9f0.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152354-1-_jpg.rf.be68d9a3fd571e135bd965b7d5520ac5.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152354-1-_jpg.rf.ea9112d9b68c71b0ba230d454ea84f3b.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152354-1-_jpg.rf.f336a756c81ba9b285b30ff8e9411a88.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152355-1-_jpg.rf.76f32119f3de794557537bc9333829d0.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152355-1-_jpg.rf.7c28d93cd93298e9c2a09e1aab5a2d4e.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152355-1-_jpg.rf.da607748283a3638875d8b478b44ce1d.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152357-1-_jpg.rf.1b0b50ba82adab3c79d0bed143411ed3.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152357-1-_jpg.rf.825618195ddcdabc6272a8d6cbd24506.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152357-1-_jpg.rf.aa2ae4a7dc10514f42bfdff2e4a53636.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152358-1-_jpg.rf.b17a83922c043731232457519ec2b326.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152358-1-_jpg.rf.c94fca5d420ede11f33c526b011ecfc7.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152358-1-_jpg.rf.e57e0dff71d037579e598a8cab95e2a4.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152358_1-1-_jpg.rf.4ce212bcf6f27552fbc90385ca42332d.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152358_1-1-_jpg.rf.60e8a5830d3bcbfd7d226d52aad7e226.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152358_1-1-_jpg.rf.a4acf3438e50ab5603dec076d7bb5d4f.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152359-1-_jpg.rf.012989e12d08b2f8d7f5c1611003141a.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152359-1-_jpg.rf.672f380d28e43a4c1302efdeb132ff4a.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152359-1-_jpg.rf.c794a44953d3b24ad53559cd1196d92b.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152400-1-_jpg.rf.56656b266518adb07dfddb71e6d069d6.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152400-1-_jpg.rf.5f6c2284128c23faa58accfc41001c94.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152400-1-_jpg.rf.8dadbf1f82a6c3daeb0595809d8b8f03.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152657-1-_jpg.rf.7303c5eba5bb83863ec2f29cdc7d7519.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152657-1-_jpg.rf.7fc46ca48ba40604a681374ac4ee9ae8.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152657-1-_jpg.rf.f731a37bff8ebba3279becbae0b92b2e.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152658-1-_jpg.rf.2c465dea82167bed9d9fa6f122780ceb.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152658-1-_jpg.rf.35754880ebd10f79d2a43bf5e3f2555f.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152658-1-_jpg.rf.8180a8d94f0f379742b59a7ae76807d0.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152700-1-_jpg.rf.51d7c782dcdf288fd9ebf8a1e77b13cc.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152700-1-_jpg.rf.9f963adde97b784286e4824f62b0443c.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152700-1-_jpg.rf.da3ee1a2c111925f654e5d064197ef08.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152702-1-_jpg.rf.5d7f49549a6be21f5b02f77ff3f72794.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152702-1-_jpg.rf.7aa7e884275f46027db3315d670a607c.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152702-1-_jpg.rf.f35fc315f4e66368c896a85cfb59d2a3.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152703-1-_jpg.rf.59ff608af10fc950870c9ca3cb73df0c.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152703-1-_jpg.rf.71050fcabf744a5f688e0ecc2f089130.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152703-1-_jpg.rf.c4c854fda69323aafb16c7e95e57964a.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152703_1-1-_jpg.rf.6ba2c62dee8280e32117b89857fe0f37.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152703_1-1-_jpg.rf.8f1b0ed81182a431992815c7b1c48bd5.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152703_1-1-_jpg.rf.a1b681bff2409bd27c1d955cdb937bc7.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152706-1-_jpg.rf.67bd2b31f940d187f8ade54382179d53.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152706-1-_jpg.rf.82a7ed8dadfcdab8c5101d0cd2cf0305.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152706-1-_jpg.rf.998e26dd5a28381f8d005ef76ad9bc8e.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152707-1-_jpg.rf.05617587d9a00d5cccb442ca6035794c.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152707-1-_jpg.rf.4eb5c62cde13a6d47f3f777cae0547e6.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152707-1-_jpg.rf.e73a5ab49efda21b58b748d3c75a5ca2.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152733-1-_jpg.rf.2a88284fe20e050f2193bf204f49e4a3.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152733-1-_jpg.rf.4e0fb3958b41987212ef8c554ff5c99a.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152733-1-_jpg.rf.5e047571ea2fa092a4de50e85aaddc90.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152734-1-_jpg.rf.3888be3bceb0cbb7ac3a32bed052e630.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152734-1-_jpg.rf.4c5f8d97d5687d5707131792ec203660.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152734-1-_jpg.rf.5c2d1c55919a7fb2df5148633793a603.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152744-1-_jpg.rf.0a44e3b7c8c9bdd398de58b3eb46ccdc.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152744-1-_jpg.rf.84d6476a2d3da94c0b2e5e94a4aa3af1.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152744-1-_jpg.rf.e76d1d452d1a0b16bdf1c3606fcd643b.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152747-1-_jpg.rf.161d2345606cfc0ff690f843e6e23100.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152747-1-_jpg.rf.2320c64af7d77b6774497725b4e05be9.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152747-1-_jpg.rf.ee840698ac83a75e9d6aa36cc3e68219.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152751-1-_jpg.rf.30ff1725c9738050f864223c5d83677f.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152751-1-_jpg.rf.4924afaa8afe9301519cdd8f58a3bf4f.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152751-1-_jpg.rf.92bcd47e20955d552fabeed15cb527d4.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152752-1-_jpg.rf.11d5ce2942f6b2d35031ab23eaed76f0.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152752-1-_jpg.rf.62f166ad30ea4a4ede41bbf3f053b253.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_152752-1-_jpg.rf.c977bf8fb3c972943c32e3a54efab083.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_154342-1-_jpg.rf.1573cd4355e6f924151ff61b3a0c6eb0.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_154342-1-_jpg.rf.76bd4b2c50b81279ad1f44935dbf2ed7.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_154342-1-_jpg.rf.a31279db6db21029efd6c37d1f13a485.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_154343-1-_jpg.rf.0ee534c60c2b2e887b303b511818751d.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_154343-1-_jpg.rf.41ca3cbb6fd2953806476da26ef0d1e3.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_154343-1-_jpg.rf.631adb15353172cdac1acf83f8eab43e.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_154358-1-_jpg.rf.16de0151ad5701c21ddeb1897073f0ff.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_154358-1-_jpg.rf.217c86106662241b471cdcf40d9306b9.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/IMG_20230805_154358-1-_jpg.rf.44cb47478f0dacb8f06ec3b430c1165a.jpg,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/OIP (1).webp,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/OIP (2).webp,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/OIP (3).webp,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/OIP (4).webp,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/OIP (5).webp,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/OIP.webp,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/th (1).webp,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/sambar/th.webp,sambar
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/ai-generated-8553025_640.jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/ai-generated-8553232_640.jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1006.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1011.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1029.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1049.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1156.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_116.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1164.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1176.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1186.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1205.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1251.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1298.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1309.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1395.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_149.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1494.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1505.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_154.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1565.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_157.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1570.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1580.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1587.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1605.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1613.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_169.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1707.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_172.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1728.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1729.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1735.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1747.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1767.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1771.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1818.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1826.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1850.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1856.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_186.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1905.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1924.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1947.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_196.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1976.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1983.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1993.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_1995.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2049.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_212.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2226.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2267.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2347.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2352.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2440.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2519.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2538.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_254.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2540.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2554.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2572.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2626.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2634.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2650.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2655.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2662.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2666.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2677.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2697.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2716.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2756.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2784.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2875.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2876.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2879.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2895.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2915.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_2974.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3004.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3013.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3048.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3106.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3121.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3157.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3168.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_321.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3246.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3259.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_326.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3337.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3364.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3382.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_346.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3489.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_350.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3508.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3527.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3545.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3556.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3570.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3581.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_359.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3642.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3686.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3718.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3736.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3754.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_383.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3855.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3882.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3885.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3905.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3951.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_3972.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4014.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4017.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4055.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4076.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4090.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4115.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4151.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4174.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4189.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_42.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4200.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4237.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4254.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4268.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4299.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4308.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4315.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4320.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_443.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4444.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4496.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4534.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_455.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4585.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4593.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4614.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4615.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4625.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4657.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4671.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4683.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4691.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4722.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4743.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4745.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4771.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4773.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4795.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4886.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4890.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4904.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4940.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_4946.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5022.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5039.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5064.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5067.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_509.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5090.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5121.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5172.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5173.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5182.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5199.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5219.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5253.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5270.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5280.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5285.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_529.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5311.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5377.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_54.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5405.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5555.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5580.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5585.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5596.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5625.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5632.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5641.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5667.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5673.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5682.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5692.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_570.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5719.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5757.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5803.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5804.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5834.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5843.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5858.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5865.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5866.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5892.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5925.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5942.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5958.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5962.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_5988.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6018.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6059.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6086.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6090.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6149.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_62.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_622.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6253.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6366.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_637.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6531.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6552.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6577.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_658.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6580.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6611.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6625.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6694.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6710.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6716.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6745.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6753.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6765.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6771.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6774.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6780.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6863.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_688.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6895.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6910.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6934.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_6954.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7002.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7049.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7068.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7133.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7141.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7156.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7230.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7281.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_73.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7310.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7325.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7327.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7351.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7368.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7376.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_739.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7397.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7435.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7507.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7531.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7536.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7538.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7544.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7547.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7582.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7613.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_766.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7671.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7690.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7696.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7713.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7751.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7757.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7804.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7807.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7813.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7836.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7842.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7846.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7871.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7931.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7935.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_7974.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8033.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_806.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8071.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8092.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8110.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8118.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8122.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8228.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8298.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8307.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8361.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8363.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8365.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8376.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8379.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8385.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8497.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8512.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8549.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8571.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8589.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8596.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_861.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8614.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8616.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8691.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8703.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8706.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8733.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8744.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_881.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8850.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8896.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8906.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8917.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_893.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_8975.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9016.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9017.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9018.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9098.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9107.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9177.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9249.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9264.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9340.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9378.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9382.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9400.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9414.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9444.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9459.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9474.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9479.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9552.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9589.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_959.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9599.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9602.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9611.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9673.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9693.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9705.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9731.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_974.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9740.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9755.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9773.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9782.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9811.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9864.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9882.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9891.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9897.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_990.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9900.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9943.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/aug_0_9972.jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/desktop-wallpaper-samosa.jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/food-meat-the-dough-cuisine-wallpaper-preview.jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/HD-wallpaper-samosa-food-snacks.jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/HD-wallpaper-samosa-hardwood-comfort-food.jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/image (11).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/image (4).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/image (7).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/image (8).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/image (9).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/images (11).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/images (12).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/images (15).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/images (24).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/images (30).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/images (32).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/images (4).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/pngtree-indian-samosa-png-image_9151772.png,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (1).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (1).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (1).png,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (10).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (10).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (11).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (11).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (12).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (12).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (13).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (13).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (14).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (14).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (15).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (15).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (16).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (16).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (17).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (17).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (18).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (18).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (19).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (19).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (2).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (2).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (2).png,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (20).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (20).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (21).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (21).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (22).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (23).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (24).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (25).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (26).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (27).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (28).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (29).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (3).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (3).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (3).png,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (30).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (31).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (32).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (33).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (34).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (35).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (36).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (37).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (38).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (39).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (4).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (4).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (4).png,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (40).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (41).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (42).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (43).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (44).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (45).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (46).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (47).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (48).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (49).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (5).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (5).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (50).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (51).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (52).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (53).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (54).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (55).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (56).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (57).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (58).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (59).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (6).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (6).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (60).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (61).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (62).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (63).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (7).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (7).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (8).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (8).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (9).jpeg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/Samosa (9).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/samosa-1366x768.jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/samosa-7180078_640.jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/samosa-hd-8k-wallpaper-stock-photographic-image_853645-48703.jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/samosa-in-the-kitchen-table-foodgraphy-ai-generated-photo (1).jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/samosa-in-the-kitchen-table-foodgraphy-ai-generated-photo.jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/samosa-indian-spicy-snack-prepared-potatoes-common-street-sn.jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/wp6619356.jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/data/samosa/wp6619640.jpg,samosa
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/idli_sambar/Idli_sambar.jpg,"idli,sambar"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/idli_sambar/Idli_sambar1.jpg,"idli,sambar"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/idli_sambar/Idli_sambar1.webp,"idli,sambar"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/idli_sambar/Idli_sambar2.jpeg,"idli,sambar"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/idli_sambar/Idli_sambar2.webp,"idli,sambar"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/idli_sambar/Idli_sambar3.webp,"idli,sambar"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/idli_sambar/Idli_sambar3jpg.jpg,"idli,sambar"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/idli_sambar/Idli_sambar4.jpg,"idli,sambar"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/idli_sambar/Idli_sambar4.webp,"idli,sambar"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/idli_sambar/Idli_sambar5.jpg,"idli,sambar"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/idli_sambar/Idli_sambar5.webp,"idli,sambar"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/idli_sambar/Idli_sambar6.jpg,"idli,sambar"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/idli_sambar/Idli_sambar7.jpeg,"idli,sambar"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/idli_sambar/Idli_sambar8.jpg,"idli,sambar"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/idli_sambar/Idli_sambar9.jpeg,"idli,sambar"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/dosa_sambar/Dosa_sambar1.jpg,"dosa,sambar"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/dosa_sambar/Dosa_sambar10.jpg,"dosa,sambar"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/dosa_sambar/Dosa_sambar2.jpg,"dosa,sambar"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/dosa_sambar/Dosa_sambar3.jpg,"dosa,sambar"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/dosa_sambar/Dosa_sambar4.jpg,"dosa,sambar"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/dosa_sambar/Dosa_sambar5.jpg,"dosa,sambar"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/dosa_sambar/Dosa_sambar6.jpg,"dosa,sambar"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/dosa_sambar/Dosa_sambar7.jpg,"dosa,sambar"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/dosa_sambar/Dosa_sambar8.jpg,"dosa,sambar"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/dosa_sambar/OIP.webp,"dosa,sambar"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/idli_dosa/Idli_Dosa.jpeg,"idli,dosa"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/idli_dosa/Idli_Dosa1.jpeg,"idli,dosa"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/idli_dosa/Idli_Dosa10.webp,"idli,dosa"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/idli_dosa/Idli_Dosa11.webp,"idli,dosa"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/idli_dosa/Idli_Dosa12.jpeg,"idli,dosa"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/idli_dosa/Idli_Dosa13.webp,"idli,dosa"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/idli_dosa/Idli_Dosa2.jpeg,"idli,dosa"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/idli_dosa/Idli_Dosa3.webp,"idli,dosa"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/idli_dosa/Idli_Dosa4.webp,"idli,dosa"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/idli_dosa/Idli_Dosa5.webp,"idli,dosa"
+C:/Users/chell/Downloads/ML_FoodProject/images/multilabel_data/idli_dosa/Idli_Dosa6.jpg,"idli,dosa"
